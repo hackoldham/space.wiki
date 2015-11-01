@@ -1,1 +1,1 @@
-Welcome to the space wiki!
+Welcome to the Hack Oldham Wiki, a repository of all things Hack Oldham, think of it as a giant digital manual.
