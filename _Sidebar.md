@@ -2,3 +2,4 @@
 2. [Discourse](http://discourse.hackoldham.com)  
 3. [Trello](http://trello.hackoldham.com)  
 4. [Website](http://hackoldham.com)  
+5. [Chat] (http://chat.hackoldham.com)
