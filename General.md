@@ -4,6 +4,6 @@ Hack Oldham is a non-profit maker space and community of digital and creative co
 ## Company Information
 Hack Oldham is a trading style of Oldham Makers Ltd  
 Company Number:  
-Address: 4 Hadrcastle Street, Oldham, OL1 1SU  
+Address: 4 Hardcastle Street, Oldham, OL1 1SU  
   
 Tel:   
