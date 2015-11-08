@@ -10,7 +10,7 @@ Online visual programming environment created by the Massachusetts institute of 
 A game where you use programming techniques to guide a robot around a maze.  
 [http://lightbot.com/hocflash2014.html](http://lightbot.com/hocflash2014.html)  
   
-** Little Alchemy **  
+**Little Alchemy**  
 A popular game where you start with 3 elements and have to combine them to make 100's more.  
 [https://littlealchemy.com/](https://littlealchemy.com/)
 
