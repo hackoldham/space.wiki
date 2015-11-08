@@ -9,6 +9,6 @@ A game where you use programming techniques to guide a robot around a maze.
 [http://lightbot.com/hocflash2014.html](http://lightbot.com/hocflash2014.html)
 
 ## Resources
-** Thingiverse **
-Library of user submitted 3d printed designs
-[http://thingiverse.com](http://thingiverse.com)
+**Thingiverse**
+Library of user submitted 3d printed designs  
+[http://thingiverse.com](http://thingiverse.com)  
