@@ -1,3 +1,5 @@
+FutureMakers is what we call our younger members, They take part in many events including [#HackTheLibrary](http://hackoldham.com/hackthelibrary/) our monthly sessions held on the 4th Saturday of the month at [Oldham Library](https://www.facebook.com/OldhamLibraryService/?fref=ts).
+
 ### Useful Links  
 **Scratch**  
 Online visual programming environment created by the Massachusetts institute of technology.  
