@@ -8,3 +8,4 @@ A repository of all things [Hack Oldham](http://www.hackoldham.com), think of it
 2. [Inductions](https://github.com/hackoldham/space/wiki/Inductions)
 3. [Policies & Procedures](https://github.com/hackoldham/space/wiki/Policies-&-Procedures)
 4. [Equipment](https://github.com/hackoldham/space/wiki/Equipment)
+5. [Groups](https://github.com/hackoldham/space/wiki/Groups)
