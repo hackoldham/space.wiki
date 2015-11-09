@@ -4,7 +4,7 @@ A repository of all things [Hack Oldham](http://www.hackoldham.com), think of it
 
 ###Index###
 
-1. [General](https://github.com/hackoldham/space/wiki/general)
+1. [General Information](https://github.com/hackoldham/space/wiki/general)
 2. [Inductions](https://github.com/hackoldham/space/wiki/Inductions)
 3. [Policies & Procedures](https://github.com/hackoldham/space/wiki/Policies-&-Procedures)
 4. [Equipment](https://github.com/hackoldham/space/wiki/Equipment)
