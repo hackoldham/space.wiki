@@ -14,9 +14,12 @@ On the settings page you will be presented with a panel with several options (pi
 
 ### Options (A brief explanation)
 
-Radio Buttons
+**Radio Buttons**
+
 **Draft:**  Lowest quality, good for faster prints.  Rougther finish will likely require work with hand tools (depending on object).
+
 **Normal:**  Reasonalbe quality depending on object, x2-x3 longer print times compared to draft.  Smoother finish compared to draft, some small work required with hand tools (depending on object).
+
 **Fine:**  Highest quality, slowest time to print (up to 6 times longer than draft).  Smoothest finish, little if any work required with hand tools to clean up a print (depending on object).
 
 
