@@ -5,7 +5,19 @@ First, make sure the printer and computer are both powered up and warmed up **be
 
 After starting the software you will need to load the design into the program, this may be either from a USB stick, a recently downloaded design in the PC you are using, or via the Hackspaces file share.  To load the file, locate and click the **+** symbol at the top of hte interface next to the **Printer Status Tab** (pictured below).
 
+
 After a few moments (or a few clicks of the + symbol), a new tab will open up named **Layout** and will automatically become the active pane.  At the bottom of the screen you will see the interface (pictured below).  To load a design from USB stick or from the File Share, click the **Add Model** button, otherwise click the **From Cloud** button and browse the online catalogue for a design.  Once your design is loaded and the model will appear in the centre of the screen, click the **To Settings** button to proceed.
+
+
+On the settings page you will be presented with a panel with several options (pictured below) and a cost which will vary depending on what options you will need in order to create a successful print.
+
+
+### Options (A brief explanation)
+
+Radio Buttons
+**Draft:**  Lowest quality, good for faster prints.  Rougther finish will likely require work with hand tools (depending on object).
+**Normal:**  Reasonalbe quality depending on object, x2-x3 longer print times compared to draft.  Smoother finish compared to draft, some small work required with hand tools (depending on object).
+**Fine:**  Highest quality, slowest time to print (up to 6 times longer than draft).  Smoothest finish, little if any work required with hand tools to clean up a print (depending on object).
 
 
 ### Trouble Shooting  
