@@ -22,6 +22,9 @@ On the settings page you will be presented with a panel with several options (pi
 
 **Fine:**  Highest quality, slowest time to print (up to 6 times longer than draft).  Smoothest finish, little if any work required with hand tools to clean up a print (depending on object).
 
+Next to each option are three sets of numbers; the time to print at each setting, the estimated weight of material used, and the estimated cost of the print based on the weight of the material used.
+
+**Custom:**  Advanced setting, used only when the file in question requires specific settings and materials to be printed.  **For complex objects only.**
 
 ### Trouble Shooting  
 **Entering Gcodes**  
