@@ -9,4 +9,4 @@ Address: 4 Hardcastle Street, Oldham, OL1 1SU
 Tel:   
 
 ## More Information
-[Contact List](https://github.com/hackoldham/space/wiki/ContactList/)
+[Contact List](https://github.com/hackoldham/space/wiki/Contact-List)
