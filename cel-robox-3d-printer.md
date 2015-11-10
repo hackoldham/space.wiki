@@ -26,6 +26,9 @@ Next to each option are three sets of numbers; the time to print at each setting
 
 **Custom:**  Advanced setting, used only when the file in question requires specific settings and materials to be printed.  **For complex objects only.**
 
+Some objects will have gaps, arches or other empty areas underneath solid areas (Consider the shape of the Letter F, one long block and two segments jutting out from the halfway and top).  To print objects with gaps and open hollows correctly, the print will require **Supports** if none are present in the design (to be broken away once the print is finished, further information below).  Further more, some larger/thinner designs may require a stabalising bed known as a **Raft** in order to print properly, whilst taller objects  may require a **Brim**, both designed by the program to provide stability and prevent warping or distortions during longer prints (especially those requiring many hours).
+
+Once you have made your selections and have 
 ### Trouble Shooting  
 **Entering Gcodes**  
 To enter a gcode go to [Status] [Head] 
