@@ -4,4 +4,4 @@
 [Cel Robox 3d Printer](https://github.com/hackoldham/space/wiki/cel-robox-3d-printer)  
 [Blacknose 40W A3 Laser Cutter](https://github.com/hackoldham/space/wiki/Blacknose-40w-A3-Laser-Cutter)
 ### Misc  
-Oculus Rift Dev Kit 1
+[Oculus Rift Dev Kit 1](https://github.com/hackoldham/space/wiki/Oculus-Rift-Dev-Kit-1)
