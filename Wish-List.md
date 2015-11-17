@@ -13,6 +13,6 @@ Work benches
 
 **Hand tools**
 
-### Crafting ### 
+### Crafting
 Sewing machines  
 Screen printing  
