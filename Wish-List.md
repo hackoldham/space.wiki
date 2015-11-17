@@ -12,3 +12,7 @@ Work benches
 **Bench tools**
 
 **Hand tools**
+
+### Crafting ### 
+Sewing machines  
+Screen printing  
