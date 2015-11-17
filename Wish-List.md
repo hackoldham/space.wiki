@@ -9,6 +9,6 @@ Stackable chairs
 ### Workshop  
 Work benches  
 
-**Bench tools **
+**Bench tools**
 
-** Hand tools **
+**Hand tools**
