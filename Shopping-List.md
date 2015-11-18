@@ -2,3 +2,7 @@ This is our shopping list, its a place to store things we need to get, such as s
 
 Wire Cutters  
 Wire Strippers  
+
+8/16/24 port switch  
+long network cables
+wifi bridge  
