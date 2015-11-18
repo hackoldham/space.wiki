@@ -1,4 +1,4 @@
-On order from [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
+Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 
 ### Supplies 
  
