@@ -52,5 +52,5 @@ Forces the printer to pause its current task until another GCODE is issued, GCod
 Resume the print job using _G0_ or _G1_
 
 ###Model Sources
-[http://www.yeggi.com/](http://www.yeggi.com/)
+[http://www.yeggi.com/](http://www.yeggi.com/)  
 [http://www.thingiverse.com/](http://www.thingiverse.com/)  
