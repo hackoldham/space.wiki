@@ -3,6 +3,12 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 ### Laser Cutting Power/Speeds 
 
 **Cutting  **  
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 | Material       | Power          | Speed  |
 | ------------- |:-------------| :-----|
 | Paper    | ? | ? |
