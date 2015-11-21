@@ -5,6 +5,9 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 2. Turn the key to the Right
 3. Set the focus height to 55mm
 
+###Lasercut 5.3
+
+
 ### Laser Cutting Power/Speeds 
 
 **Cutting**  
