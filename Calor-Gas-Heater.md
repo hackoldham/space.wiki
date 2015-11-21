@@ -5,7 +5,13 @@ Website : [embassygas.co.uk](embassygas.co.uk)
 
 ###Operating Instructions
 
+####Switching on
+
 1. Open the valve on the tank by turning the lever to point up.  
 
-2. 
+2. Turn the control dial to ignition  
+
+3. Press and hold the control dial down while repeatedly pressing the the ignition button until the unit ignites  
+
+4. Hold the control dial down for a further 10 seconds, then turn to the designed heat setting. 
  
