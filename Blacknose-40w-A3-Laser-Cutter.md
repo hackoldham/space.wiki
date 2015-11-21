@@ -5,8 +5,8 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 **Cutting  **  
 | Material       | Power          | Speed  |
 | ------------- |:-------------| :-----|
-| Paper    |  |  |
-| Cardboard      |      |    |
+| Paper    | ? | ? |
+| Cardboard      | ?     | ?   |
 
 **Engraving  **  
 | Material       | Power          | Speed  |
