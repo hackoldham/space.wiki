@@ -9,5 +9,5 @@
 [Oculus Rift Dev Kit 1](https://github.com/hackoldham/space/wiki/Oculus-Rift-Dev-Kit-1)
 
 ### Misc 
-[Calor Gas Heater](https://github.com/hackoldham/space/wiki/Calor-Gas-Heater)
+[Calor Gas Heater](https://github.com/hackoldham/space/wiki/Calor-Gas-Heater)  
 [Bravilor Coffee Maker] (https://github.com/hackoldham/space/wiki/Bravilor-Coffee-Maker)
