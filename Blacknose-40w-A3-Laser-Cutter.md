@@ -16,7 +16,7 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 | ------------- |:-------------| :-----|
 | Paper         | ?            | ?     |
 | Cardboard      | ?           | ?    |
-| Corrugated Cardboard      | 30          | 20   |
+| Corrugated Cardboard      | 30          | 30   |
 
 **Engraving**  
 
