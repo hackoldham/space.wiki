@@ -5,5 +5,8 @@
 [Blacknose 40W A3 Laser Cutter](https://github.com/hackoldham/space/wiki/Blacknose-40w-A3-Laser-Cutter)  
 [Cubify Sense Handheld 3d Scanner](https://github.com/hackoldham/space/wiki/cubify-sense) 
 [Makerbot Digitizer](https://github.com/hackoldham/space/wiki/Makerbot-Digitizer)  
-### Misc  
+### Dev Kits  
 [Oculus Rift Dev Kit 1](https://github.com/hackoldham/space/wiki/Oculus-Rift-Dev-Kit-1)
+
+### Misc 
+[Calor Gas Heater](https://github.com/hackoldham/space/wiki/Calor-Gas-Heater)
