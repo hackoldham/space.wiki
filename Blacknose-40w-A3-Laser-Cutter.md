@@ -2,14 +2,14 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 
 ### Laser Cutting Power/Speeds 
 
-**Cutting  **  
+**Cutting**  
 
 | Material       | Power       | Speed  |
 | ------------- |:-------------| :-----|
 | Paper         | ?            | ?     |
 | Cardboard      | ?           | ?    |
 
-**Engraving  **  
+**Engraving**  
 
 | Material       | Power       | Speed  |
 | ------------- |:-------------| :-----|
