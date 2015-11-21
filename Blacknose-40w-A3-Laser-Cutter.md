@@ -1,14 +1,18 @@
 Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 
-### Laser Cutting Power/Speeds   
-   |
-    | Cell 1, row 1
-    | Cell 2, row 1
-    |-
-    | Cell 1, row 2
-    | Cell 2, row 2
-    | Cell 3, row 2
-    |
+### Laser Cutting Power/Speeds 
+
+**Cutting  **
+| Material       | Power          | Speed  |
+| ------------- |:-------------| :-----|
+| Paper    |  |  |
+| Cardboard      |      |    |
+
+**Engraving  **
+| Material       | Power          | Speed  |
+| ------------- |:-------------| :-----|
+| Paper    |  |  |
+| Cardboard      |      |    |
 ### Supplies 
  
 [http://hobarts.com/](http://hobarts.com/)
