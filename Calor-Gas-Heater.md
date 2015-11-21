@@ -4,4 +4,8 @@ Telephone +44 (0) 161 681 1563
 Website : [embassygas.co.uk](embassygas.co.uk) 
 
 ###Operating Instructions
+
+1. Open the valve on the tank by turning the lever to point up.  
+
+2. 
  
