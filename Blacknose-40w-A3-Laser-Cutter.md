@@ -4,17 +4,19 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 
 **Cutting**  
 
-| Material       | Power       | Speed  |
+| Material       | Speed      | Power  |
 | ------------- |:-------------| :-----|
 | Paper         | ?            | ?     |
 | Cardboard      | ?           | ?    |
+| Corrugated Cardboard      | 30          | 20   |
 
 **Engraving**  
 
-| Material       | Power       | Speed  |
+| Material       | Speed      | Power  |
 | ------------- |:-------------| :-----|
 | Paper         | ?            | ?     |
 | Cardboard      | ?           | ?    |
+| Corrugated Cardboard      | 20          | 30   |
  
 [http://hobarts.com/](http://hobarts.com/)
 
