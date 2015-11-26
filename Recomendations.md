@@ -13,6 +13,6 @@
 [https://play.google.com/store/apps/details?id=com.sometimeswefly.littlealchemy&hl=en](Little Alchemy)
 
 ### IOS
-[https://itunes.apple.com/gb/app/stop-motion-studio/id441651297?mt=8](Stop Motion Studio)  
-[https://itunes.apple.com/gb/app/little-alchemy/id542467126?mt=8](Little Alchemy)
+[Stop Motion Studio](https://itunes.apple.com/gb/app/stop-motion-studio/id441651297?mt=8)  
+[Little Alchemy](https://itunes.apple.com/gb/app/little-alchemy/id542467126?mt=8)
 
