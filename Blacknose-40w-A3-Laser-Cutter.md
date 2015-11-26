@@ -30,5 +30,6 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 [http://hobarts.com/](http://hobarts.com/)
 
 ### Templates
-[http://thingiverse.com/](http://thingiverse.com/)  
+[http://thingiverse.com/](http://thingiverse.com/) 
+[http://vectorink.com/] (http://vectorink.com/)   
 [http://www.makercase.com/](http://www.makercase.com/)
