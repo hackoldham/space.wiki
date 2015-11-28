@@ -24,6 +24,7 @@ Games
 
 ### IOS  
 Stop Motion Animation  
-[Stop Motion Studio](https://itunes.apple.com/gb/app/stop-motion-studio/id441651297?mt=8)     
+[Stop Motion Studio](https://itunes.apple.com/gb/app/stop-motion-studio/id441651297?mt=8) 
+    
 Games   
 [Little Alchemy](https://itunes.apple.com/gb/app/little-alchemy/id542467126?mt=8)
