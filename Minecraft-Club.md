@@ -4,19 +4,19 @@ We maintain 2 servers hosted with [GG Servers](https://ggservers.net) for the gr
 
 # Server Rules
 
-1.No Griefing
+1. No Griefing
 
-2.No Spamming
+2. No Spamming
 
-3.No Cursing/No Constant Cursing
+3. No Cursing/No Constant Cursing
 
-4.No Trolling/Flaming
+4. No Trolling/Flaming
 
-5.No Asking for OP, Ranks, or Items
+5. No Asking for OP, Ranks, or Items
 
-6.Respect all Players
+6. Respect all Players
 
-7.Obey Staff Theyre the Law  
+7. Obey Staff They're the Law  
 
 8. No Racist or Sexist Remarks  
 
