@@ -7,6 +7,8 @@ We maintain 2 servers hosted with [GG Servers](https://ggservers.net) for the gr
 
 **Survival  **  
 
+### Commands  
+
 Commands are only available to adult users, Important commands to note are as follows.
 
 /Whitelist list  
