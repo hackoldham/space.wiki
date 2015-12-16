@@ -4,6 +4,8 @@ We maintain 2 servers hosted with [GG Servers](https://ggservers.net) for the gr
 
 # Server Rules
 
+# Technical Stuff
+
 ### Server Config Details    
 Creative
 
