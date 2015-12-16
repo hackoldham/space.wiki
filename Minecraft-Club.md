@@ -11,10 +11,16 @@ Survival
 
 Commands are only available to adult users, Important commands to note are as follows.
 
+**Whitelist**
+
 /Whitelist list  
  
 /Whitelist Add  
 
+**Core Protect**
+
 /co inspect  
+/co restore t:x r:x  
+/co undo  
 
 
