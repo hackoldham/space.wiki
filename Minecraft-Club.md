@@ -20,7 +20,12 @@ Commands are only available to adult users, Important commands to note are as fo
 **Core Protect**
 
 /co inspect  
-/co restore t:x r:x  
+Turn on block data inspector
+
+/co restore t:x r:y   
+Restore block data where time = x and radius = y  
+
 /co undo  
+Undo the last restore
 
 
