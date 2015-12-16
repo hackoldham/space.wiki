@@ -13,9 +13,14 @@ Commands are only available to adult users, Important commands to note are as fo
 
 **Whitelist**
 
-/Whitelist list  
+/Whitelist list
+List all whitelisted players    
  
-/Whitelist Add  
+/Whitelist Add username  
+Add a player to the whitelist  
+
+/Whitelist Remove username  
+Remove a player from the whitelist  
 
 **Core Protect**
 
