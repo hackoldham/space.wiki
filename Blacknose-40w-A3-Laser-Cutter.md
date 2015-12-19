@@ -17,6 +17,9 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 | Paper         | ?            | ?     |
 | Cardboard      | ?           | ?    |
 | Corrugated Cardboard      | 30          | 30   |
+| Acrylic      | 10         | 30   |
+| Ply  (3mm)    | 10         | 30   |
+| mdf  (3mm)    | 10         | 30   |
 
 **Engraving**  
 
@@ -25,6 +28,9 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 | Paper         | ?            | ?     |
 | Cardboard      | ?           | ?    |
 | Corrugated Cardboard      | 20          | 30   |
+| Acrylic  (3mm)    | ?         | ?   |
+| Ply  (3mm)    | ?         | ?   |
+| mdf  (3mm)    | ?         | ?   |
  
 ###Supplies   
 [http://hobarts.com/](http://hobarts.com/)
