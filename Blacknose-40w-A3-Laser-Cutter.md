@@ -6,8 +6,8 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 3. Set the focus height to 55mm
 
 ###Manuals
-[Chiller](http://hackoldham.com/wp-content/uploads/2015/12/CW-3000-hiendro.pdf)  
-[Cutter] (http://hackoldham.com/wp-content/uploads/2015/12/blacknosemanualv0.2.pdf)  
+[Hiendro Chiller](http://hackoldham.com/wp-content/uploads/2015/12/CW-3000-hiendro.pdf)  
+[Blacknose Laser Cutter] (http://hackoldham.com/wp-content/uploads/2015/12/blacknosemanualv0.2.pdf)  
 
 ###Lasercut 5.3
 
