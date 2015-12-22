@@ -10,6 +10,9 @@ Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)
 [Blacknose Laser Cutter] (http://hackoldham.com/wp-content/uploads/2015/12/blacknosemanualv0.2.pdf)  
 
 ###Lasercut 5.3
+The control software installed on laser cutting pc requires a dongle to run, however the demo version can be installed on your own computer for testing.
+
+[Lasercut 5.3 Demo](http://hackoldham.com/wp-content/uploads/2015/12/lasercut5_3.zip)
 
 
 ### Laser Cutting Power/Speeds 
