@@ -1,11 +1,12 @@
 Start of our policies, list scraped from [here](http://knowhownonprofit.org/organisation/operations/legal/copy_of_policies)
 
-* board responsibilities
-* finance
-* code of conduct
-* whistle-blowing
-* data protection
-* equal opportunities
-* health and safety
-* child protection
-* risk management
+* Board Responsibilities
+* Finance
+* Code of Conduct
+* Whistle Blowing
+* Data Protection
+* Equal Opportunities
+* Health and Safety
+* Child Protection
+* Risk Management
+* Fair Use 
