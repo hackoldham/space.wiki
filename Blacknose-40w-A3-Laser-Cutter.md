@@ -1,5 +1,5 @@
 Supplied by [http://www.justaddsharks.co.uk/](http://www.justaddsharks.co.uk/)  
-###Prepearing to cut
+###Cutting Basics
 
 1. Turn on all 4 switches on the extension lead
 2. Turn the key to the Right
