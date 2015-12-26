@@ -57,4 +57,7 @@ Restore block data where time = x and radius = y
 /co undo  
 Undo the last restore
 
+**Telepads**  
+/telepad create {telepad_name} 351  
+
 
