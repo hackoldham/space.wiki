@@ -4,3 +4,5 @@
 4. [Trello](http://trello.hackoldham.com)  
 5. [Website](http://hackoldham.com)  
 6. [Chat] (http://chat.hackoldham.com)
+
+*indicates an affiliate link, funds generated go towards funding the space.
