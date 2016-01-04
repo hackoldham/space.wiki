@@ -25,6 +25,12 @@ Each player has an agenda: as a villager, hunt down the werewolves; as a werewol
 
 ### Board Games
 
+**Monopoly Marvel Comics**  
+Monopoly, the world's favourite family gaming brand, teams up with Marvel Comics. Amass the ultimate comic book collection as you buy, sell and trade your way through the Marvel Comics Collector's Edition of Monopoly.  
+[More Information ](http://monopoly.wikia.com/wiki/Marvel_Comics_Collector's_Edition) - [Buy Here*] (http://monopoly.wikia.com/wiki/Marvel_Comics_Collector's_Edition)  
+
+
+  
 **Star Wars X-Wing Miniatures Game**  
 Take the role of squad leader and command a group of merciless Imperial or daring Rebel pilots in furious ship-to-ship space combat.  
 [More Information](https://www.fantasyflightgames.com/en/products/x-wing/) - [Buy Here*]  (http://www.amazon.co.uk/gp/product/1616613769/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=1616613769&linkCode=as2&tag=hacold-21)  
