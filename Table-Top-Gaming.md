@@ -35,7 +35,7 @@ The players are disease-fighting specialists whose mission is to treat disease h
 
 **Munchkin Deluxe**  
 Gloat at your impending victory, or curse the fates as your rivals move past you. The board has rooms numbered 1 to 10; use your favorite miniatures or any other counters you like* to mark your progress through the dungeon.  
-[More Information](http://www.worldofmunchkin.com/gameboard/) - [Buy Here*] (http://www.worldofmunchkin.com/gameboard/)  
+[More Information](http://www.worldofmunchkin.com/gameboard/) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B004U7JJWE/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B004U7JJWE&linkCode=as2&tag=hacold-21)   
  
 
 ### Role Play Games
