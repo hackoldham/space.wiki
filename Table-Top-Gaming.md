@@ -32,6 +32,10 @@ Players take on the role of a survivor amid city streets sprawling with Zombies.
 **Pandemic**  
 The players are disease-fighting specialists whose mission is to treat disease hotspots while researching cures for each of four plagues before they get out of hand.  
 [More Information](https://boardgamegeek.com/boardgame/30549/pandemic) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B00A2HD40E/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B00A2HD40E&linkCode=as2&tag=hacold-21">Pandemic</a><img src=")  
+
+**Munchkin Deluxe**  
+Gloat at your impending victory, or curse the fates as your rivals move past you. The board has rooms numbered 1 to 10; use your favorite miniatures or any other counters you like* to mark your progress through the dungeon.  
+[More Information](http://www.worldofmunchkin.com/gameboard/) - [Buy Here*] (http://www.worldofmunchkin.com/gameboard/)  
  
 
 ### Role Play Games
