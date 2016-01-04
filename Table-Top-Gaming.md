@@ -25,6 +25,11 @@ Each player has an agenda: as a villager, hunt down the werewolves; as a werewol
 
 ### Board Games
 
+**Lords of Waterdeep**  
+You are one of several Lords of Waterdeep with a secret objective, and you are vying against other influential lords for control of the city.    
+[More Information](http://boardgaming.com/games/board-games/dungeons-and-dragons-lords-of-waterdeep) - [Buy Here*] (http://www.amazon.co.uk/gp/product/0786959916/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=0786959916&linkCode=as2&tag=hacold-21)  
+
+
 **Monopoly Marvel Comics**  
 Monopoly, the world's favourite family gaming brand, teams up with Marvel Comics. Amass the ultimate comic book collection as you buy, sell and trade your way through the Marvel Comics Collector's Edition of Monopoly.  
 [More Information ](http://monopoly.wikia.com/wiki/Marvel_Comics_Collector's_Edition) - [Buy Here*] (http://monopoly.wikia.com/wiki/Marvel_Comics_Collector's_Edition)  
