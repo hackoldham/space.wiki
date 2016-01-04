@@ -22,7 +22,7 @@ Crazy & chaotic card game that's different every time you play.
 Each player has an agenda: as a villager, hunt down the werewolves; as a werewolf, convince the other villagers that you're innocent, while secretly dining on those same villagers each night. Dozens of special roles are available to help both the villagers and the werewolves achieve their goals while thwarting their opponents.  
 [More Information] (https://boardgamegeek.com/boardgame/38159/ultimate-werewolf-ultimate-edition) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B008I33KLM/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B008I33KLM&linkCode=as2&tag=hacold-21) 
 
-**Game of Thrones** 
+**Game of Thrones**   
 Game of Thrones is a card game for two players based on the epic HBO series where players assume control of either House Stark or House Lannister.  
 [More Information](https://www.fantasyflightgames.com/en/products/game-of-thrones-the-card-game/) - [Buy Here*] (http://www.amazon.co.uk/gp/product/1616615885/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=1616615885&linkCode=as2&tag=hacold-21)  
 
