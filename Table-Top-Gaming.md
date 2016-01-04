@@ -27,7 +27,11 @@ Each player has an agenda: as a villager, hunt down the werewolves; as a werewol
 
 **Zombies!!!**  
 Players take on the role of a survivor amid city streets sprawling with Zombies.  
-[More Information](https://boardgamegeek.com/boardgame/2471/zombies) -[Buy Here*] (http://www.amazon.co.uk/gp/product/B000HX1NBA/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B000HX1NBA&linkCode=as2&tag=hacold-21)
+[More Information](https://boardgamegeek.com/boardgame/2471/zombies) -[Buy Here*] (http://www.amazon.co.uk/gp/product/B000HX1NBA/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B000HX1NBA&linkCode=as2&tag=hacold-21)  
+
+**Pandemic**  
+The players are disease-fighting specialists whose mission is to treat disease hotspots while researching cures for each of four plagues before they get out of hand.  
+[More Information](https://boardgamegeek.com/boardgame/30549/pandemic) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B00A2HD40E/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B00A2HD40E&linkCode=as2&tag=hacold-21">Pandemic</a><img src=")  
  
 
 ### Role Play Games
