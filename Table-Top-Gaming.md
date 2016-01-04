@@ -40,7 +40,15 @@ Gloat at your impending victory, or curse the fates as your rivals move past you
 ### Dice Games/Games with no home
 
 **Dominoes**  
-The classic game of club dominoes.   
-[More Information](http://www.mastersgames.com/rules/dominoes-rules.htm) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B00D5VQL72/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B00D5VQL72&linkCode=as2&tag=hacold-21")    
+The classic game of dominoes.     
+[More Information](http://www.mastersgames.com/rules/dominoes-rules.htm) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B00D5VQL72/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B00D5VQL72&linkCode=as2&tag=hacold-21")  
+
+**Zombie Dice** 
+Zombie Dice is fun for any zombie fan (or the whole zombie family). The 13 custom dice are your victims. Push your luck to eat their brains, but stop before the shotgun blasts end your turn!  
+[More Information] (http://www.sjgames.com/dice/zombiedice/) - [Buy Here*]  (http://www.amazon.co.uk/gp/product/B00D745RTU/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B00D745RTU&linkCode=as2&tag=hacold-21)    
+
+
+
+  
 
 ### Role Play Games
