@@ -18,6 +18,10 @@ A 100 card game version of the viral card game Superfight. Create hilarious figh
 Crazy & chaotic card game that's different every time you play.  
 [More Information ](http://www.looneylabs.com/our-games) - [Buy Here *] (http://www.amazon.co.uk/gp/product/192978001X/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=192978001X&linkCode=as2&tag=hacold-21">Fluxx</a><img src="http://ir-uk.amazon-adsystem.com/e/ir?t=hacold-21&l=as2&o=2&a=192978001X)  
 
+**Ultimate Werewolf**  
+Each player has an agenda: as a villager, hunt down the werewolves; as a werewolf, convince the other villagers that you're innocent, while secretly dining on those same villagers each night. Dozens of special roles are available to help both the villagers and the werewolves achieve their goals while thwarting their opponents.  
+[More Information ](https://boardgamegeek.com/boardgame/38159/ultimate-werewolf-ultimate-edition) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B008I33KLM/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B008I33KLM&linkCode=as2&tag=hacold-21) 
+
 
 
 ### Board Games
