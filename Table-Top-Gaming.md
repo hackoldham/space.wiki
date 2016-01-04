@@ -14,7 +14,7 @@ Exploding Kittens is a kitty-powered version of Russian Roulette. Players take t
 A 100 card game version of the viral card game Superfight. Create hilarious fighters with these cards, then argue over who would win in a fight between them.  
 [More Information](http://www.superfightgame.com/collections/all) - [Buy Here *] (http://www.amazon.co.uk/gp/product/B017CBKE3W/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B017CBKE3W&linkCode=as2&tag=hacold-21">SUPERFIGHT: 500-Card Core Deck by Skybound Games</a><img src="http://ir-uk.amazon-adsystem.com/e/ir?t=hacold-21&l=as2&o=2&a=B017CBKE3W)  
 
-**Fluxx*
+**Fluxx**  
 Crazy & chaotic card game that's different every time you play.  
 [More Information ](http://www.looneylabs.com/our-games) - [Buy Here *] (http://www.amazon.co.uk/gp/product/192978001X/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=192978001X&linkCode=as2&tag=hacold-21">Fluxx</a><img src="http://ir-uk.amazon-adsystem.com/e/ir?t=hacold-21&l=as2&o=2&a=192978001X)  
 
