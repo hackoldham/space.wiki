@@ -25,6 +25,11 @@ Each player has an agenda: as a villager, hunt down the werewolves; as a werewol
 
 ### Board Games
 
+**Risk (The Game of Strategic Conquest)**  
+The classic war game Risk has been updated and revised for 2008. The new version has a drastically changed victory condition: complete three objectives while controlling your capital. This shortens the game playing time to around 90 minutes.  
+[More Information](https://boardgamegeek.com/boardgame/37198/risk-revised-edition) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B001CA4CJ2/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B001CA4CJ2&linkCode=as2&tag=hacold-21)  
+
+  
 **Lords of Waterdeep**  
 You are one of several Lords of Waterdeep with a secret objective, and you are vying against other influential lords for control of the city.    
 [More Information](http://boardgaming.com/games/board-games/dungeons-and-dragons-lords-of-waterdeep) - [Buy Here*] (http://www.amazon.co.uk/gp/product/0786959916/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=0786959916&linkCode=as2&tag=hacold-21)  
