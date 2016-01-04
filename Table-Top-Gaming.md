@@ -39,8 +39,8 @@ Gloat at your impending victory, or curse the fates as your rivals move past you
  
 ### Dice Games/Games with no home
 
-**Dominoes**
-The classic game of club dominoes. 
+**Dominoes**  
+The classic game of club dominoes.   
 [More Information](http://www.mastersgames.com/rules/dominoes-rules.htm) - [Buy Here*] (http://www.amazon.co.uk/gp/product/B00D5VQL72/ref=as_li_tl?ie=UTF8&camp=1634&creative=6738&creativeASIN=B00D5VQL72&linkCode=as2&tag=hacold-21")    
 
 ### Role Play Games
