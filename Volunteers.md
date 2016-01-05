@@ -1,6 +1,6 @@
 # Rota
 
-| Week       | Monday          | Tuesday  | Wednesday | Thursday | Friday | Saturday | Sunday
+| Week       | Mon | Tue | Wed | Thu | Fri | Sat | Sun
 | ------------- |:-------------:| -----:| -----:| -----:| -----:| -----:| -----:|
 | 1     | AP/?? |  ||||||
 | 2   | DS/??      |    ||||||
