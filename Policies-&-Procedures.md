@@ -2,7 +2,7 @@ Start of our policies, list scraped from [here](http://knowhownonprofit.org/orga
 
 * Board Responsibilities
 * Finance
-* Code of Conduct
+* [Code of Conduct](https://github.com/hackoldham/space/wiki/Codes-of-Conduct)
 * Whistle Blowing
 * Data Protection
 * Equal Opportunities
