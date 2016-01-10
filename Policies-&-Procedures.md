@@ -6,7 +6,7 @@ Start of our policies, list scraped from [here](http://knowhownonprofit.org/orga
 * Whistle Blowing
 * Data Protection
 * Equal Opportunities
-* Health and Safety
+* [Health & Safety](https://github.com/hackoldham/space/wiki/Health-&-Safety)
 * Child Protection
 * Risk Management
 * Fair Use 
