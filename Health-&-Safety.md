@@ -133,5 +133,5 @@ The Committee will organise an annual inspection of the premises to monitor heal
 
 The appointed Health & Safety person is responsible for ensuring the fire risk assessment is undertaken and implemented (to be kept on record).
 
-Back[Back](javascript:history.go(-1)")
+[Back](javascript:history.go(-1))
 
