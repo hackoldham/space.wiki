@@ -13,4 +13,4 @@ A repository of all things [Hack Oldham](http://www.hackoldham.com), think of it
 7. [Recommendations] (https://github.com/hackoldham/space/wiki/Recomendations)
 8. [Shopping List] (https://github.com/hackoldham/space/wiki/Shopping-List)  
 9. [Wish List] (https://github.com/hackoldham/space/wiki/Wish-List)  
-10. [To do List] (https://github.com/hackoldham/space/wiki/To-do-List)  
+10. [Resources] (https://github.com/hackoldham/space/wiki/Resources)  
