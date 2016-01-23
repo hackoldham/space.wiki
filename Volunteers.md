@@ -9,3 +9,8 @@
 | 5 | AP/AH      |    ||||||
 
 Contact Details for members are available [here](https://github.com/hackoldham/space/wiki/Contact-List) 
+
+### Volunteer Roles
+
+Organiser
+Group Leader
