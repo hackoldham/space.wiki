@@ -12,5 +12,5 @@ Contact Details for members are available [here](https://github.com/hackoldham/s
 
 ### Volunteer Roles
 
-Organiser
+Organiser  
 Group Leader
