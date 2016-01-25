@@ -20,5 +20,5 @@ Work benches
 ### Crafting
 Sewing machines  
 Screen printing 
-Badge Maker
+Badge Maker  
 Embroidery Machine 
