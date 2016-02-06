@@ -15,4 +15,4 @@ Contact Details for members are available [here](https://github.com/hackoldham/s
 Organiser  
 Group Leader  
 [Membership Coordinator] (Membership Coordinator)  
-eMarketeer
+[eMarketeer] (https://github.com/hackoldham/space/wiki/eMarketeer)
