@@ -15,4 +15,4 @@ Contact Details for members are available [here](https://github.com/hackoldham/s
 Organiser  
 Group Leader  
 [Membership Coordinator] (Membership Coordinator)  
-E-marketing Volunteer
+eMarketing Volunteer
