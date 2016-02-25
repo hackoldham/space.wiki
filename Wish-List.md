@@ -21,7 +21,7 @@ Lockable Cabinets
 
 ### Crafting
 Sewing machines  
-Screen printing 
+Screen printing  
 Badge Maker  
 Embroidery Machine 
 
