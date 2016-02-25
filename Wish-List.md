@@ -24,3 +24,7 @@ Sewing machines
 Screen printing 
 Badge Maker  
 Embroidery Machine 
+
+### Misc.  
+Glass Jars  
+Ping Pong Balls (yes really)    
